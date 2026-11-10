@@ -60,9 +60,13 @@
 			"is the f-droid submission still in review",
 			"is open grind on fdroid yet",
 			"any news on the f-droid release",
-			"can i install open grind from f-droid"
+			"can i install open grind from f-droid",
+			"when will open grind show up in the f-droid app",
+			"the f-droid merge request was merged, when can i download it",
+			"i can't find open grind in f-droid",
+			"can i switch from the apk to f-droid without losing my data"
 		],
-		"answer": "As of November 10, 2026, Open Grind's F-Droid submission ([!47217](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/47217)) is awaiting review, updated for v0.1.0-rc.1.1 with one build per CPU type. Once it's live, F-Droid will build it from source and update it automatically, usually 1-3 days after each official release. The optional Google sign-in, reCAPTCHA and push add-ons won't be on F-Droid because they bundle prebuilt or proprietary code. Until then, use [opengrind.org/download](https://opengrind.org/download)."
+		"answer": "Open Grind's F-Droid submission ([!47217](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/47217)) was merged on November 10, 2026. It should appear in the F-Droid app between November 12 and 14, 2026, after F-Droid's next build and signing cycle, or a few days later if that first build fails. F-Droid builds it from source and publishes it only if it matches the official release, so it carries the same signature and you can switch from the opengrind.org APK to F-Droid without reinstalling; Google Play installs must be uninstalled first. After that, F-Droid updates usually arrive 2-5 days after each official release. The optional Google sign-in, reCAPTCHA and push add-ons aren't on F-Droid because they bundle prebuilt or proprietary code. Until then, use [opengrind.org/download](https://opengrind.org/download)."
 	},
 	{
 		"id": "report-bug",
