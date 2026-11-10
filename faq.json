@@ -25,7 +25,7 @@
 			"will these be pre-built or do we need to build ourselves?",
 			"which download link should i use"
 		],
-		"answer": "Download Open Grind for Android, Windows, macOS or Linux from the official page [opengrind.org/download](https://opengrind.org/download). On Android you can also install it from [Google Play](https://play.google.com/store/apps/details?id=org.opengrind). Every release, with its changelog, is also listed on the [releases page](https://git.opengrind.org/open-grind/open-grind/releases). It's free and needs no account. Don't install APKs reuploaded anywhere else. Report bugs here, in #general:opengrind.org, or in the [issue tracker](https://git.opengrind.org/open-grind/open-grind/issues)."
+		"answer": "Download Open Grind for Android, Windows, macOS or Linux from the official page [opengrind.org/download](https://opengrind.org/download). On Android you can also install it from [Google Play](https://play.google.com/store/apps/details?id=org.opengrind) or [F-Droid](https://f-droid.org/packages/org.opengrind/). Every release, with its changelog, is also listed on the [releases page](https://git.opengrind.org/open-grind/open-grind/releases). It's free and needs no account. Don't install APKs reuploaded anywhere else. Report bugs here, in #general:opengrind.org, or in the [issue tracker](https://git.opengrind.org/open-grind/open-grind/issues)."
 	},
 	{
 		"id": "updates",
@@ -48,7 +48,7 @@
 			"how do i update open grind on windows",
 			"how do i update open grind on mac"
 		],
-		"answer": "If you installed Open Grind from Google Play, Google Play updates it. Otherwise, Open Grind has an opt-in in-app updater. Enable \"check updates automatically\" in the app settings and you'll get a one-tap \"Download update\" prompt whenever a new version is out. To update manually, install the new version from [opengrind.org/download](https://opengrind.org/download) over the old one. New releases are also posted in #announcements:opengrind.org and the [releases RSS feed](https://git.opengrind.org/open-grind/open-grind/releases.rss)."
+		"answer": "If you installed Open Grind from Google Play or F-Droid, that app store updates it. Otherwise, Open Grind has an opt-in in-app updater. Enable \"check updates automatically\" in the app settings and you'll get a one-tap \"Download update\" prompt whenever a new version is out. To update manually, install the new version from [opengrind.org/download](https://opengrind.org/download) over the old one. New releases are also posted in #announcements:opengrind.org and the [releases RSS feed](https://git.opengrind.org/open-grind/open-grind/releases.rss)."
 	},
 	{
 		"id": "fdroid",
@@ -66,7 +66,7 @@
 			"i can't find open grind in f-droid",
 			"can i switch from the apk to f-droid without losing my data"
 		],
-		"answer": "Open Grind's F-Droid submission ([!47217](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/47217)) was merged on November 10, 2026. It should appear in the F-Droid app between November 12 and 14, 2026, after F-Droid's next build and signing cycle, or a few days later if that first build fails. F-Droid builds it from source and publishes it only if it matches the official release, so it carries the same signature and you can switch from the opengrind.org APK to F-Droid without reinstalling; Google Play installs must be uninstalled first. After that, F-Droid updates usually arrive 2-5 days after each official release. The optional Google sign-in, reCAPTCHA and push add-ons aren't on F-Droid because they bundle prebuilt or proprietary code. Until then, use [opengrind.org/download](https://opengrind.org/download)."
+		"answer": "Yes. Open Grind is on [F-Droid](https://f-droid.org/packages/org.opengrind/). F-Droid builds it from source and publishes it only if it matches the official release, so it carries the same signature and you can switch from the opengrind.org APK to F-Droid without reinstalling; Google Play installs must be uninstalled first. F-Droid picks the right APK for your phone and updates it, usually 2-5 days after each official release. The optional Google sign-in, reCAPTCHA and push add-ons aren't on F-Droid because they bundle prebuilt or proprietary code, but Open Grind from F-Droid can still install them for you after warning that they bypass F-Droid's checks."
 	},
 	{
 		"id": "report-bug",
@@ -1402,7 +1402,7 @@
 			"how do i install addons in open grind",
 			"what is the fcm service app"
 		],
-		"answer": "Add-ons are separate downloadable apps or services that keep proprietary code or prebuilt heavy binaries out of Open Grind. [Google OAuth](https://git.opengrind.org/open-grind/google-oauth-app/releases) for Sign in with Google, the [reCAPTCHA helper](https://git.opengrind.org/open-grind/recaptcha-helper/releases) and the [FCM service](https://git.opengrind.org/open-grind/fcm-service/releases) for instant push notifications. The add-ons are not available in F-Droid or other app stores."
+		"answer": "Add-ons are separate downloadable apps or services that keep proprietary code or prebuilt heavy binaries out of Open Grind. [Google OAuth](https://git.opengrind.org/open-grind/google-oauth-app/releases) for Sign in with Google, the [reCAPTCHA helper](https://git.opengrind.org/open-grind/recaptcha-helper/releases) and the [FCM service](https://git.opengrind.org/open-grind/fcm-service/releases) for instant push notifications. The add-ons are not available in F-Droid or other app stores. Open Grind from F-Droid can still install them for you after warning that they bypass F-Droid's checks; the Google Play version can't, so install them from their release pages."
 	},
 	{
 		"id": "album-limit",
@@ -4025,7 +4025,7 @@
 			"can i share the apk file with my friends",
 			"is there a faster download mirror"
 		],
-		"answer": "No. Official releases are only published at [opengrind.org/download](https://opengrind.org/download), on git.opengrind.org and on [Google Play](https://play.google.com/store/apps/details?id=org.opengrind), and you don't need an account to download. Don't download Open Grind builds from Telegram, GitHub or any other unofficial sources. If downloads ever become impossible, official mirrors with verification instructions will be announced."
+		"answer": "No. Official releases are only published at [opengrind.org/download](https://opengrind.org/download), on git.opengrind.org, on [Google Play](https://play.google.com/store/apps/details?id=org.opengrind) and on [F-Droid](https://f-droid.org/packages/org.opengrind/), and you don't need an account to download. Don't download Open Grind builds from Telegram, GitHub or any other unofficial sources. If downloads ever become impossible, official mirrors with verification instructions will be announced."
 	},
 	{
 		"id": "faq-bot",
@@ -5907,6 +5907,6 @@
 			"universal apk or arm64",
 			"which version for my phone"
 		],
-		"answer": "The universal APK works on every phone. Since v0.1.0-rc.1 there are also smaller APKs for one CPU type each: arm64-v8a fits almost every phone from recent years, armeabi-v7a is for old 32-bit phones, and x86_64 and x86 are for emulators and Chromebooks. If unsure, take the universal one. From the update after rc.1 on, the in-app updater downloads the smaller APK for your phone automatically. Downloads: [opengrind.org/download](https://opengrind.org/download)."
+		"answer": "The universal APK works on every phone. Since v0.1.0-rc.1 there are also smaller APKs for one CPU type each: arm64-v8a fits almost every phone from recent years, armeabi-v7a is for old 32-bit phones, and x86_64 and x86 are for emulators and Chromebooks. If unsure, take the universal one. From the update after rc.1 on, the in-app updater downloads the smaller APK for your phone automatically. F-Droid and Google Play pick the right one for you. Downloads: [opengrind.org/download](https://opengrind.org/download)."
 	}
 ]
