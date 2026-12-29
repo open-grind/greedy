@@ -50,7 +50,7 @@
 			"Is there a manual way to trigger the update inside the app?",
 			"Where is the update button in the app?"
 		],
-		"answer": "If you installed Open Grind from Google Play, F-Droid, AltStore PAL or TestFlight, that app store updates it. The .deb updates through the project's apt repository. Otherwise, Open Grind has an opt-in in-app updater. Enable \"check updates automatically\" in the app settings and you'll get a one-tap \"Download update\" prompt whenever a new version is out. To update manually, install the new version from [opengrind.org/download](https://opengrind.org/download) over the old one. New releases are also posted in #announcements:opengrind.org and the [releases RSS feed](https://git.opengrind.org/open-grind/open-grind/releases.rss)."
+		"answer": "If you installed Open Grind from Google Play, F-Droid, AltStore PAL or TestFlight, that app store updates it. The .deb updates through the project's apt repository. Otherwise, Open Grind has an opt-in in-app updater. Enable \"check updates automatically\" in the app settings and the app shows \"New update available\" whenever a new version is out. To update manually, install the new version from [opengrind.org/download](https://opengrind.org/download) over the old one. New releases are also posted in #announcements:opengrind.org and the [releases RSS feed](https://git.opengrind.org/open-grind/open-grind/releases.rss)."
 	},
 	{
 		"id": "fdroid",
@@ -124,7 +124,7 @@
 			"is there any way to test it on iOS, or do we need to wait for an official release?",
 			"can someone please share the ipa file?"
 		],
-		"answer": "Yes, for iPhones with iOS 16.4 or later. Install it from AltStore PAL (recommended, only in the EU, Brazil and Japan) or TestFlight, or sideload the IPA. There is no iPad build. All links and instructions: [opengrind.org/download](https://opengrind.org/guides/download#ios)"
+		"answer": "Yes, for iPhones with iOS 16.4 or later. Install it from AltStore PAL (recommended, only in the EU, Brazil and Japan) or sideload the IPA. TestFlight is currently unavailable. There is no iPad build. All links and instructions: [opengrind.org/download](https://opengrind.org/guides/download#ios)"
 	},
 	{
 		"id": "windows",
@@ -425,7 +425,7 @@
 			"can a 16 year old use open grind",
 			"does the open grind app have age verification"
 		],
-		"answer": "No. Open Grind does not implement, bypass or change any part of Grindr's age or identity verification, which Grindr enforces on its servers, and never will. If your account got locked for age verification, complete the verification once in the official Grindr app. If you're under 18, you're not welcome on a hookup app or in the Open Grind chat rooms, and you're strongly advised not to try to get around the checks."
+		"answer": "No. Open Grind does not implement, bypass or change any part of Grindr's age or identity verification, which Grindr enforces on its servers, and never will. If your account got locked because your location was set to a wrong place, tap \"Reset location\" in the warning (v0.1.0-rc.3 or newer) and set your real location. Otherwise, complete the verification once in the official Grindr app. If you're under 18, you're not welcome on a hookup app or in the Open Grind chat rooms, and you're strongly advised not to try to get around the checks."
 	},
 	{
 		"id": "map-api-key",
@@ -528,7 +528,7 @@
 			"Why grid isn't sorted?",
 			"My grid is like half local guys and half accounts over 100mi away"
 		],
-		"answer": "Open Grind doesn't sort the grid, it shows profiles in the order Grindr's API returns them, and Grindr mixes nearby and far-away profiles (the first ones come as full profiles, the rest as partially available ones), so keep scrolling. Sorting properly is harder than it looks because profiles arrive in mixed batches and some hide their distance, so it's a client-side feature planned for after the MVP. Follow [#149](https://git.opengrind.org/open-grind/open-grind/issues/149) (sorting) and [#150](https://git.opengrind.org/open-grind/open-grind/issues/150) (distance filter)."
+		"answer": "Update to v0.1.0-rc.3 or newer, which sorts the grid by distance. Older versions show profiles in the order Grindr sends them, with popular and boosted profiles before nearer ones. Profiles that hide their distance stay close to where Grindr placed them, so a few of them can appear in a row. Filtering the grid by distance isn't possible yet, follow [#150](https://git.opengrind.org/open-grind/open-grind/issues/150)."
 	},
 	{
 		"id": "open-grind-similarity",
@@ -795,7 +795,7 @@
 			"Why put Open Grind to Google Play?",
 			"how is it possible (from a legal perspective) to publish it on play store?"
 		],
-		"answer": "Open Grind is available on [Google Play](https://play.google.com/store/apps/details?id=org.opengrind), but that version is outdated, because Google keeps rejecting new ones, and it can't install add-ons by itself. Get the latest version from [opengrind.org/download](https://opengrind.org/download). On iPhone, Open Grind is on AltStore PAL and TestFlight, not on Apple's App Store. Open Grind stays Open. Gatekeeping or hiding the project does not protect it. Spread Open Grind as widely as possible. Anyone can mirror the open source code, so there's no switch that shuts it down."
+		"answer": "Open Grind is available on [Google Play](https://play.google.com/store/apps/details?id=org.opengrind), but that version is outdated, because Google keeps rejecting new ones, and it can't install add-ons by itself. Get the latest version from [opengrind.org/download](https://opengrind.org/download). On iPhone, Open Grind is on AltStore PAL, not on Apple's App Store. TestFlight is currently unavailable. Open Grind stays Open. Gatekeeping or hiding the project does not protect it. Spread Open Grind as widely as possible. Anyone can mirror the open source code, so there's no switch that shuts it down."
 	},
 	{
 		"id": "how-to-install",
@@ -882,7 +882,7 @@
 			"is there a stable release yet",
 			"what's the difference between beta and mvp"
 		],
-		"answer": "Open Grind is not stable yet. v0.1.0-rc.2 (December 15, 2026) is the second release candidate, and v0.1.0-rc.2.1 is a follow-up with fixes and Sign in with Apple. rc.2 is meant to be the last release with new features before v0.1.0 (MVP). Most likely an rc.3 with bug fixes comes first and is then promoted to v0.1.0. The newest release is always at [opengrind.org/download](https://opengrind.org/download). Alpha builds were early open testing, betas are milestones toward the MVP, and a release candidate (rc) comes right before a release. MVP (minimum viable product) means v0.1.0, the first stable version covering basic everyday Grindr use; client-side extras come after it. Then come 0.1.x patches, 0.2.0+ feature releases, and 1.0, meant to fully replace the official app."
+		"answer": "Open Grind is not stable yet. v0.1.0-rc.3 (December 29, 2026) is the third release candidate. More release candidates can follow before v0.1.0 (MVP). The newest release is always at [opengrind.org/download](https://opengrind.org/download). Alpha builds were early open testing, betas are milestones toward the MVP, and a release candidate (rc) comes right before a release. MVP (minimum viable product) means v0.1.0, the first stable version covering basic everyday Grindr use; client-side extras come after it. Then come 0.1.x patches, 0.2.0+ feature releases, and 1.0, meant to fully replace the official app."
 	},
 	{
 		"id": "bsd",
@@ -967,7 +967,7 @@
 			"Is there any json for adding Open Grind as a source in Feather or Altstore?",
 			"what are the restrictions on publishing this to the App Store for iOS?"
 		],
-		"answer": "Open Grind isn't on Apple's App Store and most likely never will be, since Apple would almost certainly reject it. You can install it in three other ways, all linked from the [download page](https://opengrind.org/guides/download#ios):\n\n- AltStore PAL (recommended): only in the EU, Brazil and Japan\n- TestFlight: works everywhere, but each build expires after 90 days\n- Sideloading the IPA with AltStore Classic, SideStore or Sideloadly: with a free Apple ID you have to refresh it every 7 days\n\nYou don't need a jailbreak."
+		"answer": "Open Grind isn't on Apple's App Store and most likely never will be, since Apple would almost certainly reject it. You can install it in other ways, all linked from the [download page](https://opengrind.org/guides/download#ios):\n\n- AltStore PAL (recommended): only in the EU, Brazil and Japan\n- Sideloading the IPA with AltStore Classic, SideStore or Sideloadly: with a free Apple ID you have to refresh it every 7 days\n- TestFlight: currently unavailable\n\nYou don't need a jailbreak."
 	},
 	{
 		"id": "ios-emulation-profile",
@@ -1000,7 +1000,7 @@
 			"possible to have open grind for macos below v13?",
 			"what is the minimum macOS version"
 		],
-		"answer": "Yes. Open Grind is available on macOS 13 or newer as a zip with a universal .app you launch from /Applications. If it says your WebView is too old, install the latest updates from Software Update (Safari 16.4 or newer). Downloads: [opengrind.org/download](https://opengrind.org/download). Since v0.1.0-rc.1, releases are notarized by Apple, so macOS opens them without warnings. When updating from v0.1.0-beta.5.1 or earlier, macOS asks up to three times for your Mac password: click \"Allow\" each time to stay signed in. There is no dmg. Homebrew can install it from the project's own tap: `brew tap open-grind/tap https://git.opengrind.org/open-grind/homebrew-tap`, `brew trust open-grind/tap`, then `brew install --cask open-grind`."
+		"answer": "Yes. Open Grind is available on macOS 13.3 or newer as a zip with a universal .app. Open it and click \"Move to Applications\" when it asks. If it says your WebView is too old, install the latest updates from Software Update (Safari 16.4 or newer). Downloads: [opengrind.org/download](https://opengrind.org/download). Since v0.1.0-rc.1, releases are notarized by Apple, so macOS opens them without warnings. When updating from v0.1.0-beta.5.1 or earlier, macOS asks up to three times for your Mac password: click \"Allow\" each time to stay signed in. There is no dmg. Homebrew can install it from the project's own tap: `brew tap open-grind/tap https://git.opengrind.org/open-grind/homebrew-tap`, `brew trust open-grind/tap`, then `brew install --cask open-grind`."
 	},
 	{
 		"id": "macos-unsigned",
@@ -1173,7 +1173,7 @@
 			"grindr google oauth chrome extension",
 			"can i sign in with google in my browser and paste the token into open grind"
 		],
-		"answer": "Yes. The Grindr Google OAuth extension runs Grindr's Sign in with Google in your browser and shows a token you paste into Open Grind (never share it). In v0.1.0-rc.2.1 only Open Grind for Android has a field for the token, desktop gets it in the next release. The extension works in desktop Firefox and Chrome and in Firefox for Android; Chrome for Android doesn't support extensions. Firefox: [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/grindr-google-oauth/) Chrome: [chromewebstore.google.com](https://chromewebstore.google.com/detail/grindr-google-oauth/oknhfchbiaghpdadehfnlkelhlflpgck) Releases: [git.opengrind.org](https://git.opengrind.org/open-grind/grindr-google-oauth-webextension/releases)"
+		"answer": "Yes. The Grindr Google OAuth extension runs Grindr's Sign in with Google in your browser and shows a token you paste into Open Grind (never share it). Open Grind has a field for the token on Android, and since v0.1.0-rc.3 on desktop too. The extension works in desktop Firefox and Chrome and in Firefox for Android; Chrome for Android doesn't support extensions. Firefox: [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/grindr-google-oauth/) Chrome: [chromewebstore.google.com](https://chromewebstore.google.com/detail/grindr-google-oauth/oknhfchbiaghpdadehfnlkelhlflpgck) Releases: [git.opengrind.org](https://git.opengrind.org/open-grind/grindr-google-oauth-webextension/releases)"
 	},
 	{
 		"id": "google-oauth-companion-app",
@@ -1265,7 +1265,7 @@
 			"where do i paste the google token",
 			"i cant seem to find the place to paste my token"
 		],
-		"answer": "With the Android companion app you normally don't copy or paste anything: go back to Open Grind and tap Sign in with Google again, and it signs you in automatically. If that keeps failing, or you got the token from the browser extension, tap \"paste the OAuth token manually\" on Open Grind's Sign in with Google screen. In v0.1.0-rc.2.1 this only exists on Android, desktop gets it in the next release. Never share the token or post it in chat, because anyone who has it can log in to your Grindr account."
+		"answer": "With the Android companion app you normally don't copy or paste anything: go back to Open Grind and tap Sign in with Google again, and it signs you in automatically. If that keeps failing, or you got the token from the browser extension, tap \"paste the OAuth token manually\" on Open Grind's Sign in with Google screen. On desktop this needs v0.1.0-rc.3 or newer. Never share the token or post it in chat, because anyone who has it can log in to your Grindr account."
 	},
 	{
 		"id": "google-sign-in-why-companion-app",
@@ -1293,7 +1293,7 @@
 			"sign in with google blocked on the windows app",
 			"cant log in with google on pc"
 		],
-		"answer": "Google refuses sign-in from the app's window on Windows. This is a known issue in v0.1.0-rc.2.1, and the next release lets you paste a token from the [Grindr Google OAuth browser extension](https://git.opengrind.org/open-grind/grindr-google-oauth-webextension) instead. Until then, use another sign-in method if your account has one, or try a few times with the sign-in window maximized, which has worked for some people. See the [guide](https://opengrind.org/guides/sign-in-with-google)."
+		"answer": "Google refuses sign-in from the app's window on Windows. Update to v0.1.0-rc.3 or newer, click \"paste the OAuth token manually\" on the Sign in with Google screen and paste a token from the [Grindr Google OAuth browser extension](https://git.opengrind.org/open-grind/grindr-google-oauth-webextension). See the [guide](https://opengrind.org/guides/sign-in-with-google)."
 	},
 	{
 		"id": "grindr-auth-token",
@@ -2282,7 +2282,7 @@
 			"does open grind warn me before teleporting to a dangerous country",
 			"warning for countries with age verification laws"
 		],
-		"answer": "Not yet. Follow updates in [#56](https://git.opengrind.org/open-grind/open-grind/issues/56). Known regions with age verification lock: United Kingdom. Users have also reported it after setting their location to Brazil or Australia. If your account got locked, complete the verification once in the official Grindr app."
+		"answer": "Not yet. Follow updates in [#56](https://git.opengrind.org/open-grind/open-grind/issues/56). Known regions with age verification lock: United Kingdom. Users have also reported it after setting their location to Brazil or Australia. If you only set your location to such a region, update to v0.1.0-rc.3 or newer, tap \"Reset location\" in the \"Age verification required\" warning and set your real location. Otherwise, complete the verification once in the official Grindr app."
 	},
 	{
 		"id": "report-profiles",
@@ -3526,7 +3526,7 @@
 			"When I sign in to normal Grindr I get the UK age assurance, but I'm not even in the UK",
 			"verification is still triggered in certain countries when you change location to them, right"
 		],
-		"answer": "Grindr puts an account under UK age verification (UK_VERIFICATION_REQUIRED) when it thinks you're in the UK, usually after you sign in from a UK IP address. Setting your location to the UK can trigger it too. Open Grind can't bypass it and shows an \"Age verification required\" warning. To clear it, sign in to the official Grindr app with your real location and an IP address outside the UK, and wait or reopen it a few times. If that doesn't work, complete the verification in the official app."
+		"answer": "Grindr puts an account under UK age verification (UK_VERIFICATION_REQUIRED) when it thinks you're in the UK, usually after you sign in from a UK IP address. Setting your location to the UK can trigger it too. Open Grind can't bypass it and shows an \"Age verification required\" warning. If you only set your location to such a region, update to v0.1.0-rc.3 or newer, tap \"Reset location\" in the \"Age verification required\" warning and set your real location. If that doesn't clear it, sign in to the official Grindr app with your real location and an IP address outside the UK, and wait or reopen it a few times. If that doesn't work, complete the verification in the official app."
 	},
 	{
 		"id": "why-grindr-bans",
@@ -4128,7 +4128,7 @@
 			"can i share the apk file with my friends",
 			"is there a faster download mirror"
 		],
-		"answer": "No. Official releases are only published at [opengrind.org/download](https://opengrind.org/download), on git.opengrind.org, on [Google Play](https://play.google.com/store/apps/details?id=org.opengrind), on [F-Droid](https://f-droid.org/packages/org.opengrind/) and, for iPhone, on AltStore PAL and TestFlight (both linked from the download page). You don't need an account to download. Don't download Open Grind builds from Telegram, GitHub or any other unofficial sources. If downloads ever become impossible, official mirrors with verification instructions will be announced."
+		"answer": "No. Official releases are only published at [opengrind.org/download](https://opengrind.org/download), on git.opengrind.org, on [Google Play](https://play.google.com/store/apps/details?id=org.opengrind), on [F-Droid](https://f-droid.org/packages/org.opengrind/) and, for iPhone, on AltStore PAL (linked from the download page). TestFlight is currently unavailable. You don't need an account to download. Don't download Open Grind builds from Telegram, GitHub or any other unofficial sources. If downloads ever become impossible, official mirrors with verification instructions will be announced."
 	},
 	{
 		"id": "faq-bot",
